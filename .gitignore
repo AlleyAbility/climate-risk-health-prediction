@@ -1,0 +1,12 @@
+data/*
+!data/README.md
+outputs/
+*.npz
+*.npy
+*.csv
+!results/metrics.csv
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+catboost_info/
+.pytest_cache/
