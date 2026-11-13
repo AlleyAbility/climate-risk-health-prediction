@@ -1,12 +1,36 @@
-data/*
-!data/README.md
+
+# Generated outputs
 outputs/
 *.npz
 *.npy
 *.csv
+
+# Allow original competition datasets
+!data/*.csv
+
+# Allow evaluation results
 !results/metrics.csv
+
+# Python
 __pycache__/
-.ipynb_checkpoints/
+*.pyc
 .venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Unnecessary starter notebook
+data/climate_health_starter_notebook_.ipynb
+
+# Training logs and caches
 catboost_info/
 .pytest_cache/
+
+# macOS
+.DS_Store
+
+# Credentials
+.env
+kaggle.json
+
